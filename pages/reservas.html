@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservas</title>
+
+    <link rel="stylesheet"
+          href="../css/reservas.css">
+
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "usuario"){
+
+        alert("Debes iniciar sesión");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<div class="sidebar">
+
+    <h1>IcaBooks</h1>
+
+    <div class="menu">
+
+        <a href="usuario.html">
+            🏠 Inicio
+        </a>
+
+        <a href="actividades.html">
+            📅 Actividades
+        </a>
+
+        <a href="reportes.html">
+            📄 Reportes
+        </a>
+
+        <a href="ayuda.html">
+            ❓ Ayuda
+        </a>
+
+        <a href="reservas.html"
+           class="activo">
+
+            🔖 Reservas
+
+        </a>
+
+        <a href="catalogo.html">
+            📚 Catálogo
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+    <div class="card-info">
+
+        <h3>
+            📚 ¿Sabías que?
+        </h3>
+
+        <p>
+            Puedes reservar hasta
+            3 libros al mismo tiempo.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="contenido">
+
+    <h1 class="titulo">
+        Reservar Libro
+    </h1>
+
+    <p class="subtitulo">
+        Completa el formulario para reservar uno o más libros.
+    </p>
+
+    <div class="contenedor-principal">
+
+        <div class="formulario">
+
+            <h2>
+                👤 Datos personales
+            </h2>
+
+            <input type="text"
+                   placeholder="Nombre completo"
+                   class="input">
+
+            <input type="text"
+                   placeholder="DNI"
+                   class="input">
+
+            <input type="text"
+                   placeholder="Teléfono"
+                   class="input">
+
+            <input type="email"
+                   placeholder="Correo electrónico"
+                   class="input">
+
+            <h2>
+                📅 Detalles de la reserva
+            </h2>
+
+            <input type="date"
+                   class="input">
+
+            <div class="aviso">
+
+                <strong>Importante:</strong>
+
+                <p>
+                    Tienes 3 días hábiles para recoger
+                    tus libros en la biblioteca.
+                </p>
+
+            </div>
+
+            <button
+                    class="btn-reservar"
+                    onclick="confirmarReserva()">
+
+                Confirmar Reserva
+
+            </button>
+
+        </div>
+
+        <div class="panel-libros">
+
+            <h2>
+                📚 Libros a reservar
+            </h2>
+
+            <div id="listaReservas">
+
+            </div>
+
+            <div class="limite">
+
+                <h3>
+                    📌 Máximo permitido
+                </h3>
+
+                <p>
+                    Puedes reservar hasta
+                    3 libros al mismo tiempo.
+                </p>
+
+            </div>
+
+            <div class="resumen">
+
+                <h3>
+                    Resumen de tu reserva
+                </h3>
+
+                <p id="totalLibros">
+                    Total de libros: 0
+                </p>
+
+                <h2 class="titulo-mis-reservas">
+
+                    📋 Mis Reservas
+
+                </h2>
+
+                <div id="misReservas">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/usuario.js"></script>
+<script src="../js/reservas.js"></script>
+
+</body>
+</html>

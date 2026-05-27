@@ -1,0 +1,324 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f3f3f3;
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:230px;
+    height:100vh;
+    background:linear-gradient(
+            180deg,
+            #9a673f,
+            #7b4f2d
+    );
+
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+    padding:25px;
+    box-sizing:border-box;
+}
+
+.sidebar h1{
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    border-radius:14px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+.activo{
+    background:rgba(255,255,255,0.2);
+}
+
+/* CARD ABAJO */
+
+.card-bienvenida{
+    margin-top:60px;
+    background:white;
+    color:#333;
+    border-radius:18px;
+    padding:20px;
+    font-size:14px;
+}
+
+/* CONTENIDO */
+
+.contenido{
+    margin-left:250px;
+    width:100%;
+    padding:25px;
+}
+
+/* PANEL */
+
+.panel{
+    background:white;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* TITULOS */
+
+.titulo{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.subtitulo{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.descripcion{
+    color:gray;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+/* ACCIONES */
+
+.acciones{
+    display:flex;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.accion-card{
+    width:120px;
+    height:100px;
+    background:white;
+    border:1px solid #eee;
+    border-radius:16px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    font-size:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* LIBROS */
+
+.titulo-libros{
+    font-size:25px;
+    margin-bottom:25px;
+}
+
+.libros{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.libro{
+    width:150px;
+    background:white;
+    border:1px solid #eee;
+    border-radius:18px;
+    padding:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.libro img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.libro h3{
+    font-size:15px;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+.libro p{
+    color:gray;
+    font-size:12px;
+    margin-bottom:10px;
+}
+
+.libro button{
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:10px;
+    background:#dff4df;
+    color:green;
+    font-size:12px;
+}
+
+/* CARD FINAL */
+
+.card-final{
+    margin-top:40px;
+    background:#f8f8f8;
+    border-radius:18px;
+    padding:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card-final h2{
+    margin:0;
+    margin-bottom:10px;
+}
+
+.card-final p{
+    color:gray;
+    font-size:14px;
+}
+
+.btn-explorar{
+    margin-top:10px;
+    padding:12px 18px;
+    background:#8b5e3c;
+    color:white;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.icono-libros{
+    font-size:70px;
+}
+
+.banner-principal{
+
+    width:100%;
+    margin:30px 0;
+}
+
+.banner-principal img{
+
+    width:100%;
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    box-shadow:
+            0 5px 20px rgba(0,0,0,.10);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width:768px){
+
+    body{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+        padding:15px;
+    }
+
+    .sidebar h1{
+        font-size:24px;
+        text-align:center;
+    }
+
+    .menu{
+        flex-direction:row;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .menu a{
+        font-size:14px;
+        padding:10px;
+    }
+
+    .card-bienvenida{
+        margin-top:20px;
+    }
+
+    .contenido{
+        margin-left:0;
+        padding:15px;
+    }
+
+    .panel{
+        padding:20px;
+    }
+
+    .titulo{
+        font-size:24px;
+    }
+
+    .acciones{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .accion-card{
+        width:140px;
+    }
+
+    .libros{
+        justify-content:center;
+    }
+
+    .card-final{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+    .icono-libros{
+        font-size:50px;
+    }
+
+    .banner-principal img{
+        height:200px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .accion-card{
+        width:100%;
+    }
+
+    .libro{
+        width:100%;
+        max-width:280px;
+    }
+
+    .titulo{
+        font-size:22px;
+    }
+
+}

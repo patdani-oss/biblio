@@ -1,0 +1,394 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    display:flex;
+    background:#f5f6fa;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    min-height:100vh;
+    background:#5c3b1e;
+    color:white;
+    padding:25px;
+}
+
+.logo h1{
+    font-size:30px;
+}
+
+.logo p{
+    color:#ddd;
+    margin-top:5px;
+}
+
+.menu{
+    margin-top:40px;
+}
+
+.menu a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:14px;
+    border-radius:10px;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:#7a5330;
+}
+
+.activo{
+    background:#8b5e34;
+}
+
+/* CONTENIDO */
+
+.contenido{
+    flex:1;
+    padding:30px;
+}
+
+.encabezado h1{
+    color:#4d2e16;
+    margin-bottom:5px;
+}
+
+.encabezado p{
+    color:#666;
+}
+
+/* ESTADISTICAS */
+
+.estadisticas{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin-top:25px;
+    margin-bottom:30px;
+}
+
+.card-estadistica{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.card-estadistica h3{
+    color:#666;
+    margin-bottom:10px;
+}
+
+.card-estadistica h2{
+    color:#5c3b1e;
+    font-size:35px;
+}
+
+/* RESERVAS */
+
+#listaReservas{
+    display:grid;
+    gap:20px;
+}
+
+.card-reserva{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.info-reserva{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.info-reserva img{
+    width:90px;
+    height:130px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.datos h2{
+    color:#4d2e16;
+    margin-bottom:10px;
+}
+
+.datos p{
+    margin-bottom:6px;
+    color:#555;
+}
+
+.estado{
+    font-weight:bold;
+}
+
+/* BOTONES */
+
+.acciones{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.btn-verde,
+.btn-azul,
+.btn-rojo,
+.btn-mensaje{
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.btn-verde{
+    background:#2ecc71;
+}
+
+.btn-azul{
+    background:#3498db;
+}
+
+.btn-rojo{
+    background:#e74c3c;
+}
+
+.btn-mensaje{
+    background:#8b5e34;
+}
+
+.btn-verde:hover{
+    background:#27ae60;
+}
+
+.btn-azul:hover{
+    background:#2980b9;
+}
+
+.btn-rojo:hover{
+    background:#c0392b;
+}
+
+.btn-mensaje:hover{
+    background:#6e4726;
+}
+
+/* MENSAJE */
+
+.mensaje{
+    margin-top:10px;
+    background:#f4f4f4;
+    padding:10px;
+    border-radius:8px;
+    color:#444;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+    .estadisticas{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .card-reserva{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+}
+
+@media(max-width:700px){
+
+    .sidebar{
+        display:none;
+    }
+
+    .estadisticas{
+        grid-template-columns:1fr;
+    }
+
+    .info-reserva{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+}
+
+.card-reserva{
+    background:#fff;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    display:flex;
+    gap:20px;
+    align-items:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.portada-libro{
+    width:120px;
+    height:170px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.info-reserva{
+    flex:1;
+}
+
+.info-reserva h2{
+    color:#8b5e3c;
+    margin-bottom:10px;
+}
+
+.acciones{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.acciones button{
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+}
+
+.btn-verde{
+    background:#27ae60;
+}
+
+.btn-azul{
+    background:#3498db;
+}
+
+.btn-rojo{
+    background:#e74c3c;
+}
+
+.btn-mensaje{
+    background:#8b5e3c;
+}
+
+.mensaje{
+    margin-top:10px;
+    background:#f8f8f8;
+    padding:10px;
+    border-radius:8px;
+}
+
+.modal{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+            rgba(0,0,0,.5);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+}
+
+.modal-contenido{
+
+    background:white;
+
+    width:500px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:
+            0 10px 30px rgba(0,0,0,.2);
+}
+
+.modal-contenido h2{
+
+    margin-bottom:15px;
+}
+
+.modal-contenido textarea{
+
+    width:100%;
+
+    height:120px;
+
+    resize:none;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:15px;
+}
+
+.modal-botones{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:10px;
+
+    margin-top:15px;
+}
+
+.btn-cancelar{
+
+    background:#e0e0e0;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.btn-enviar{
+
+    background:#8b5e3c;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}

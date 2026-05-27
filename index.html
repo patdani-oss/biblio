@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Virtual</title>
+
+    <link rel="stylesheet"
+          href="css/index.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="logo">
+        📚 Biblioteca Virtual
+    </div>
+
+    <div>
+        <a href="login.html" class="btn-nav">
+            Iniciar Sesión
+        </a>
+
+        <a href="registro.html" class="btn-nav">
+            Registrarse
+        </a>
+    </div>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-texto">
+
+        <h1>
+            Bienvenido a la Biblioteca Virtual
+        </h1>
+
+        <p>
+            Lee, aprende y descubre nuevos mundos
+            desde cualquier lugar.
+        </p>
+
+        <button onclick="mensajeLogin()"
+                class="btn-explorar">
+
+            Explorar Catálogo
+
+        </button>
+
+    </div>
+
+    <div class="hero-imagen">
+
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=1200"
+             alt="Biblioteca">
+
+    </div>
+
+</section>
+
+<!-- CATEGORÍAS -->
+
+<section class="categorias">
+
+    <h2>
+        📂 Explora por categorías
+    </h2>
+
+    <div class="grid-categorias">
+
+        <div class="categoria"
+             onclick="explorarCategoria('Novela')">
+
+            Novela
+
+        </div>
+
+        <div class="categoria"
+             onclick="explorarCategoria('Fantasía')">
+
+            Fantasía
+
+        </div>
+
+        <div class="categoria"
+             onclick="explorarCategoria('Infantil')">
+
+            Infantil
+
+        </div>
+
+        <div class="categoria"
+             onclick="explorarCategoria('Terror')">
+
+            Terror
+
+        </div>
+
+        <div class="categoria"
+             onclick="explorarCategoria('Romance')">
+
+            Romance
+
+        </div>
+
+        <div class="categoria"
+             onclick="explorarCategoria('Desarrollo Personal')">
+
+            Desarrollo Personal
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LIBROS DESTACADOS -->
+
+<section class="libros">
+
+    <h2>
+        ⭐ Libros destacados
+    </h2>
+
+    <div class="grid-libros">
+
+        <div class="libro">
+
+            <img src="https://i.postimg.cc/xdnYjkyJ/images-(5).jpg">
+
+            <h3>
+                El Alquimista
+            </h3>
+
+            <button onclick="mensajeLogin()">
+
+                📖 Leer PDF
+
+            </button>
+
+        </div>
+
+        <div class="libro">
+
+            <img src="https://i.postimg.cc/1zwc0xyR/images-(1).jpg">
+
+            <h3>
+                El Principito
+            </h3>
+
+            <button onclick="mensajeLogin()">
+
+                🔖 Reservar
+
+            </button>
+
+        </div>
+
+        <div class="libro">
+
+            <img src="https://i.postimg.cc/SsDfQmdK/dracu.jpg">
+
+            <h3>
+                Drácula
+            </h3>
+
+            <button onclick="mensajeLogin()">
+
+                🔖 Reservar
+
+            </button>
+
+        </div>
+
+        <div class="libro">
+
+            <img src="https://i.postimg.cc/tRhj7kwV/images-(2).jpg">
+
+            <h3>
+                Harry Potter y la Piedra Filosofal
+            </h3>
+
+            <button onclick="mensajeLogin()">
+
+                📖 Leer PDF
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    Biblioteca Virtual © 2026
+
+</footer>
+
+<script src="js/index.js"></script>
+
+</body>
+</html>

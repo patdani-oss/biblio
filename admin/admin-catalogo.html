@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo Admin</title>
+
+    <link rel="stylesheet"
+          href="admin-catalogo.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <h2>📚 Biblioteca Virtual</h2>
+
+    <a href="admin.html">
+        🏠 Dashboard
+    </a>
+
+    <a href="admin-catalogo.html"
+       class="activo">
+        📖 Libros
+    </a>
+
+
+    <a href="admin-reservas.html">
+        🔖 Reservas
+    </a>
+
+    <a href="admin-reportes.html">
+        📊 Reportes
+    </a>
+
+    <a href="admin-actividades.html">
+        📝 Actividades
+    </a>
+
+    <a href="../index.html">
+        🚪 Cerrar sesión
+    </a>
+
+</div>
+
+<div class="contenido">
+
+    <div class="top">
+
+        <h1>
+            Catálogo de Libros
+        </h1>
+
+        <button onclick="abrirModal()"
+                class="btnAgregar">
+
+            + Agregar Libro
+
+        </button>
+
+    </div>
+
+    <div class="filtros">
+
+        <input type="text"
+               id="buscador"
+               placeholder="Buscar libro..."
+               onkeyup="buscarLibro()">
+
+        <select id="filtroCategoria"
+                onchange="filtrarCategoria()">
+
+            <option value="todos">
+                Todas las categorías
+            </option>
+
+        </select>
+
+    </div>
+
+    <div id="contenedorLibros"
+         class="libros">
+
+    </div>
+
+</div>
+
+<!-- MODAL -->
+
+<div class="modal"
+     id="modal">
+
+    <div class="modalContenido">
+
+        <h2>
+            Agregar Libro
+        </h2>
+
+        <input type="text"
+               id="titulo"
+               placeholder="Título">
+
+        <input type="text"
+               id="categoria"
+               placeholder="Categoría">
+
+        <input type="text"
+               id="imagen"
+               placeholder="URL imagen">
+
+        <input type="text"
+               id="pdf"
+               placeholder="URL PDF">
+
+        <button onclick="guardarLibro()">
+            Guardar
+        </button>
+
+        <button onclick="cerrarModal()"
+                class="cerrar">
+
+            Cancelar
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="admin-catalogo.js"></script>
+
+</body>
+</html>

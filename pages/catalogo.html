@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo</title>
+
+    <link rel="stylesheet"
+          href="../css/catalogo.css">
+
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "usuario"){
+
+        alert("Debes iniciar sesión");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <h1>IcaBooks</h1>
+
+    <div class="menu">
+
+        <a href="usuario.html">
+            🏠 Inicio
+        </a>
+
+        <a href="actividades.html">
+            📅 Actividades
+        </a>
+
+        <a href="reportes.html">
+            📄 Reportes
+        </a>
+
+        <a href="ayuda.html">
+            ❓ Ayuda
+        </a>
+
+        <a href="reservas.html">
+            🔖 Mis reservas
+        </a>
+
+        <a href="catalogo.html"
+           class="activo">
+
+            📚 Catálogo
+
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+    <div class="card-bienvenida">
+
+        <h3>
+            📖 ¡Bienvenido!
+        </h3>
+
+        <p>
+            Explora nuestro catálogo
+            y encuentra tu próxima lectura favorita.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="contenido">
+
+    <h1 class="titulo">
+        Catálogo de Libros
+    </h1>
+
+    <!-- BUSCADOR -->
+
+    <div class="buscador-contenedor">
+
+        <input type="text"
+               id="buscador"
+               placeholder="🔍 Buscar libro..."
+               class="buscador"
+               onkeyup="buscarLibro()">
+
+        <select id="categoria"
+                class="categoria"
+                onchange="filtrarCategoria()">
+
+            <option value="todos">
+                Todas las categorías
+            </option>
+
+            <option value="fantasia">
+                Fantasía
+            </option>
+
+            <option value="infantil">
+                Infantil
+            </option>
+
+            <option value="novela">
+                Novela
+            </option>
+
+            <option value="terror">
+                Terror
+            </option>
+
+            <option value="desarrollo personal">
+                Desarrollo Personal
+            </option>
+
+            <option value="romance">
+                Romance
+            </option>
+
+            <option value="comic">
+                Còmic
+            </option>
+
+            <option value="juvenil">
+                Juvenil
+            </option>
+
+            <option value="aventura">
+                Aventura
+            </option>
+
+        </select>
+
+    </div>
+
+    <!-- LIBROS -->
+
+    <div id="contenedorLibros"
+         class="grid-libros">
+
+    </div>
+
+</div>
+
+<script src="../js/catalogo.js"></script>
+
+<script src="../js/usuario.js"></script>
+
+</body>
+</html>
+

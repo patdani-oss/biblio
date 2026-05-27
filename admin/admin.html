@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Panel Administrador</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "admin"){
+
+        alert("Acceso denegado");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <h2>📚 Biblioteca Virtual</h2>
+
+        <p>Administrador</p>
+
+    </div>
+
+    <div class="menu">
+
+        <a href="admin.html" class="activo">
+            🏠 Dashboard
+        </a>
+
+        <a href="admin-catalogo.html">
+            📚 Libros
+        </a>
+
+
+        <a href="admin-reservas.html">
+            🔖 Reservas
+        </a>
+
+        <a href="admin-reportes.html">
+            📊 Reportes
+        </a>
+
+        <a href="admin-actividades.html">
+            📅 Actividades
+        </a>
+
+    </div>
+
+    <div class="cerrar">
+
+        <a href="#" onclick="cerrarSesion()">
+            🚪 Cerrar sesión
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="main">
+
+    <!-- CABECERA -->
+
+    <div class="header">
+
+        <div>
+
+            <h1>
+                Panel de Administración
+            </h1>
+
+            <p>
+                Bienvenido al sistema de gestión de la Biblioteca Virtual.
+            </p>
+
+        </div>
+
+        <div class="perfil">
+
+            <div class="foto">
+
+                👤
+
+            </div>
+
+            <div>
+
+                <h3>Administrador</h3>
+
+                <span>admin@admin.com</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TARJETAS -->
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Total de libros</h3>
+
+            <h2 id="totalLibros">
+                0
+            </h2>
+
+            <p>En catálogo</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Disponibles PDF</h3>
+
+            <h2 id="pdfDisponibles">
+                0
+            </h2>
+
+            <p>Para lectura</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Reservables</h3>
+
+            <h2 id="librosReserva">
+                0
+            </h2>
+
+            <p>Con reserva</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Usuarios</h3>
+
+            <h2 id="totalUsuarios">
+                0
+            </h2>
+
+            <p>Registrados</p>
+
+        </div>
+
+    </div>
+
+    <!-- SEGUNDA FILA -->
+
+    <div class="contenido">
+
+        <div class="actividad">
+
+            <h2>
+                Actividad reciente
+            </h2>
+
+            <ul>
+
+                <li>Daniela reservó "El Principito"</li>
+
+                <li>Carlos leyó PDF "1984"</li>
+
+                <li>Ana canceló una reserva</li>
+
+                <li>Juan reservó "El Alquimista"</li>
+
+            </ul>
+
+        </div>
+
+        <div class="resumen">
+
+            <h2>
+                Resumen del sistema
+            </h2>
+
+            <p>
+                Libros registrados:
+                <span id="librosResumen">0</span>
+            </p>
+
+            <p>
+                Usuarios:
+                <span id="usuariosResumen">0</span>
+            </p>
+
+            <p>
+                PDFs disponibles:
+                <span id="pdfResumen">0</span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ACCIONES -->
+
+    <div class="acciones">
+
+        <h2>
+            Acciones rápidas
+        </h2>
+
+        <div class="accionesGrid">
+
+            <a href="admin-catalogo.html" class="accion">
+                📚
+                <h3>Gestionar Libros</h3>
+            </a>
+
+            <a href="#" class="accion">
+                👥
+                <h3>Usuarios</h3>
+            </a>
+
+            <a href="#" class="accion">
+                📊
+                <h3>Reportes</h3>
+            </a>
+
+            <a href="#" class="accion">
+                🔖
+                <h3>Reservas</h3>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

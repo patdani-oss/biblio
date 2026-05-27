@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reportes</title>
+
+    <link rel="stylesheet"
+          href="../css/reportes.css">
+
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "usuario"){
+
+        alert("Debes iniciar sesión");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <h1>IcaBooks</h1>
+
+    <div class="menu">
+
+        <a href="usuario.html">
+            🏠 Inicio
+        </a>
+
+        <a href="actividades.html">
+            📅 Actividades
+        </a>
+
+        <a href="reportes.html" class="activo">
+            📄 Reportes
+        </a>
+
+        <a href="ayuda.html">
+            ❓ Ayuda
+        </a>
+
+        <a href="reservas.html">
+            🔖 Reservas
+        </a>
+
+        <a href="catalogo.html">
+            📚 Catálogo
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+    <div class="card-info">
+
+        <h3>
+            💡 Tu opinión importa
+        </h3>
+
+        <p>
+            Ayúdanos a mejorar nuestra biblioteca enviando tus reportes.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="contenido">
+
+    <div class="titulo-seccion">
+
+        <h1>📋 Enviar Reporte</h1>
+
+        <p>
+            Cuéntanos lo que sucede en la biblioteca para poder mejorar.
+        </p>
+
+    </div>
+
+    <!-- FORMULARIO -->
+
+    <div class="formulario-reporte">
+
+        <div class="lado-izquierdo">
+
+            <label>
+                Asunto del reporte
+            </label>
+
+            <input type="text"
+                   id="nombreReporte"
+                   placeholder="Ej. Libro dañado, ruido en sala de lectura, etc.">
+
+            <label>
+                Descripción
+            </label>
+
+            <textarea id="descripcionReporte"
+                      placeholder="Describe detalladamente el problema"></textarea>
+
+        </div>
+
+        <div class="lado-derecho">
+
+            <h3>
+                📎 Adjuntar archivo
+            </h3>
+
+            <p>
+                Puedes adjuntar una imagen relacionada con tu reporte.
+            </p>
+
+            <input type="file"
+                   id="archivoReporte">
+
+        </div>
+
+    </div>
+
+    <button class="btn-enviar"
+            onclick="enviarReporte()">
+
+        📤 Enviar reporte
+
+    </button>
+
+    <!-- REPORTES -->
+
+    <div class="mis-reportes">
+
+        <h2>
+            📑 Mis reportes enviados
+        </h2>
+
+        <p>
+            Consulta el estado de tus reportes anteriores.
+        </p>
+
+        <div id="listaReportes">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/usuario.js"></script>
+
+<script src="../js/reportes.js"></script>
+
+</body>
+</html>
+

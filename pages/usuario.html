@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio</title>
+
+    <link rel="stylesheet"
+          href="../css/usuario.css">
+
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "usuario"){
+
+        alert("Debes iniciar sesión");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <h1>IcaBooks</h1>
+
+    <div class="menu">
+
+        <a href="usuario.html" class="activo">
+            🏠 Inicio
+        </a>
+
+        <a href="actividades.html">
+            📅 Actividades
+        </a>
+
+        <a href="reportes.html">
+            📄 Reportes
+        </a>
+
+        <a href="ayuda.html">
+            ❓ Ayuda
+        </a>
+
+        <a href="reservas.html">
+            🔖 Mis reservas
+        </a>
+
+        <a href="catalogo.html">
+            📚 Catálogo
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="card-bienvenida">
+
+        <h3>
+            👋 ¡Bienvenido!
+        </h3>
+
+        <p>
+            Descubre, reserva y disfruta
+            de tu próxima lectura favorita.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="contenido">
+
+    <!-- PANEL -->
+
+    <div class="panel">
+
+        <h1 class="titulo">
+            Inicio
+        </h1>
+
+        <p class="subtitulo">
+            Bienvenido/a 👋
+        </p>
+
+        <p class="descripcion">
+            Explora, reserva y disfruta de miles
+            de libros disponibles para ti.
+        </p>
+
+        <!-- BANNER -->
+
+        <div class="banner-principal">
+
+            <img
+                    src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200"
+                    alt="Biblioteca">
+
+        </div>
+
+        <!-- LIBROS -->
+
+        <h2 class="titulo-libros">
+
+            ⭐ Libros destacados
+
+        </h2>
+
+        <div class="libros">
+
+            <!-- LIBRO -->
+
+            <div class="libro">
+
+                <img src="https://i.postimg.cc/XYNGspd9/67c9014aec833f3b2ef2952e6e6cd56a.webp">
+
+                <h3>1984</h3>
+
+                <p>George Orwell</p>
+
+                <button>
+                    Disponible
+                </button>
+
+            </div>
+
+            <!-- LIBRO -->
+
+            <div class="libro">
+
+                <img src="https://i.postimg.cc/PfVQBrNR/100_años.webp">
+
+                <h3>
+                    Cien años de soledad
+                </h3>
+
+                <p>
+                    Gabriel García Márquez
+                </p>
+
+                <button>
+                    Disponible
+                </button>
+
+            </div>
+
+            <!-- LIBRO -->
+
+            <div class="libro">
+
+                <img src="https://i.postimg.cc/1zwc0xyR/images-(1).jpg">
+
+                <h3>
+                    El principito
+                </h3>
+
+                <p>
+                    Antoine de Saint-Exupéry
+                </p>
+
+                <button>
+                    Disponible
+                </button>
+
+            </div>
+
+            <!-- LIBRO -->
+
+            <div class="libro">
+
+                <img src="https://i.postimg.cc/W4dMsrrm/descarga.jpg">
+
+                <h3>
+                    Don Quijote
+                </h3>
+
+                <p>
+                    Miguel de Cervantes
+                </p>
+
+                <button>
+                    Disponible
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD FINAL -->
+
+        <div class="card-final">
+
+            <div>
+
+                <h2>
+                    Tu próxima lectura te espera
+                </h2>
+
+                <p>
+                    Explora nuestro catálogo y encuentra
+                    historias que te inspiren.
+                </p>
+
+                <button
+                        class="btn-explorar"
+                        onclick="window.location.href='catalogo.html'">
+
+                    Explorar catálogo
+
+                </button>
+
+            </div>
+
+            <div class="icono-libros">
+
+                📚
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js/usuario.js"></script>
+
+</body>
+</html>
+

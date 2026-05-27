@@ -1,0 +1,312 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f8f6f4;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:white;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:35px;
+    font-weight:bold;
+    color:#8b5e3c;
+}
+
+.btn-nav{
+    background:#8b5e3c;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    margin-left:10px;
+    transition:0.3s;
+}
+
+.btn-nav:hover{
+    background:#6f472d;
+}
+
+/* HERO */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px;
+    background:linear-gradient(
+            to right,
+            #f7f2ee,
+            #fff
+    );
+}
+
+.hero-texto{
+    width:45%;
+}
+
+.hero-texto h1{
+    font-size:70px;
+    color:#4d2c17;
+    margin-bottom:20px;
+}
+
+.hero-texto p{
+    font-size:26px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.btn-explorar{
+    background:#8b5e3c;
+    color:white;
+    border:none;
+    padding:18px 35px;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-explorar:hover{
+    background:#6f472d;
+}
+
+.hero-imagen{
+    width:45%;
+}
+
+.hero-imagen img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* CATEGORIAS */
+
+.categorias{
+    padding:60px;
+}
+
+.categorias h2{
+    color:#5c3b22;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.grid-categorias{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.categoria{
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    font-size:20px;
+    font-weight:bold;
+    color:#8b5e3c;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.categoria:hover{
+    transform:translateY(-5px);
+}
+
+/* LIBROS */
+
+.libros{
+    padding:0 60px 60px;
+}
+
+.libros h2{
+    color:#5c3b22;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+.grid-libros{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.libro{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.libro img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.libro h3{
+    margin-top:15px;
+    color:#5c3b22;
+}
+
+.libro button{
+    width:100%;
+    border:none;
+    background:#8b5e3c;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.libro button:hover{
+    background:#6f472d;
+}
+
+/* FOOTER */
+
+footer{
+    background:white;
+    text-align:center;
+    padding:25px;
+    color:#777;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-texto,
+    .hero-imagen{
+        width:100%;
+    }
+
+    .hero-texto h1{
+        font-size:50px;
+    }
+
+    .grid-libros{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .grid-categorias{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* ========================= */
+/* TABLETS */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+        text-align:center;
+    }
+
+    .hero{
+        padding:40px 20px;
+    }
+
+    .hero-texto h1{
+        font-size:45px;
+    }
+
+    .hero-texto p{
+        font-size:20px;
+    }
+
+    .grid-libros{
+        grid-template-columns:1fr;
+    }
+
+    .grid-categorias{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* ========================= */
+/* CELULARES */
+/* ========================= */
+
+@media(max-width:480px){
+
+    .navbar{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:24px;
+        text-align:center;
+    }
+
+    .navbar div{
+        display:flex;
+        flex-direction:column;
+        gap:10px;
+        width:100%;
+        align-items:center;
+    }
+
+    .btn-nav{
+        width:180px;
+        text-align:center;
+        margin-left:0;
+    }
+
+    .hero{
+        padding:25px 15px;
+    }
+
+    .hero-texto h1{
+        font-size:32px;
+    }
+
+    .hero-texto p{
+        font-size:18px;
+    }
+
+    .btn-explorar{
+        width:100%;
+    }
+
+    .categorias,
+    .libros{
+        padding:20px;
+    }
+
+    .categoria{
+        font-size:18px;
+        padding:20px;
+    }
+
+    .libro img{
+        height:220px;
+    }
+
+}

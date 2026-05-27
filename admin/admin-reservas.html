@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Gestión de Reservas
+    </title>
+
+    <link rel="stylesheet"
+          href="admin-reservas.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <h1>
+            IcaBooks
+        </h1>
+
+        <p>
+            Administrador
+        </p>
+
+    </div>
+
+    <div class="menu">
+
+        <a href="admin.html">
+
+            🏠 Dashboard
+
+        </a>
+
+        <a href="admin-catalogo.html">
+
+            📚 Libros
+
+        </a>
+
+        <a href="admin-actividades.html">
+
+            📅 Actividades
+
+        </a>
+
+        <a href="admin-reportes.html">
+
+            📄 Reportes
+
+        </a>
+
+        <a href="admin-reservas.html"
+           class="activo">
+
+            🔖 Reservas
+
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="contenido">
+
+    <div class="encabezado">
+
+        <div>
+
+            <h1>
+                Gestión de Reservas
+            </h1>
+
+            <p>
+                Administra las reservas realizadas por los usuarios.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ESTADÍSTICAS -->
+
+    <div class="estadisticas">
+
+        <div class="card-estadistica">
+
+            <h3>
+                Total reservas
+            </h3>
+
+            <h2 id="totalReservas">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="card-estadistica">
+
+            <h3>
+                Pendientes
+            </h3>
+
+            <h2 id="pendientes">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="card-estadistica">
+
+            <h3>
+                Listas para recoger
+            </h3>
+
+            <h2 id="listas">
+
+                0
+
+            </h2>
+
+        </div>
+
+        <div class="card-estadistica">
+
+            <h3>
+                Entregadas
+            </h3>
+
+            <h2 id="entregadas">
+
+                0
+
+            </h2>
+
+        </div>
+
+    </div>
+
+    <!-- LISTA DE RESERVAS -->
+
+    <div id="listaReservas">
+
+    </div>
+
+</div>
+
+<!-- MODAL MENSAJE -->
+
+<div id="modalMensaje" class="modal">
+
+    <div class="modal-contenido">
+
+        <h2>
+            📩 Enviar mensaje
+        </h2>
+
+        <textarea
+                id="textoMensaje"
+                placeholder="Escribe el mensaje para el usuario">
+        </textarea>
+
+        <div class="modal-botones">
+
+            <button
+                    class="btn-cancelar"
+                    onclick="cerrarModal()">
+
+                Cancelar
+
+            </button>
+
+            <button
+                    class="btn-enviar"
+                    onclick="guardarMensaje()">
+
+                Enviar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "admin"){
+
+        alert("Acceso denegado");
+
+        window.location.href =
+            "../index.html";
+    }
+
+</script>
+
+<script src="admin-reservas.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Actividades</title>
+
+    <link rel="stylesheet"
+          href="../css/actividades.css">
+
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "usuario"){
+
+        alert("Debes iniciar sesión");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <h1>IcaBooks</h1>
+
+    <div class="menu">
+
+        <a href="usuario.html">
+            🏠 Inicio
+        </a>
+
+        <a href="actividades.html">
+            📅 Actividades
+        </a>
+
+        <a href="reportes.html">
+            📄 Reportes
+        </a>
+
+        <a href="ayuda.html">
+            ❓ Ayuda
+        </a>
+
+        <a href="reservas.html">
+            🔖 Reservas
+        </a>
+
+        <a href="catalogo.html">
+            📚 Catálogo
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+
+<div class="contenido">
+
+    <h1>
+        📅 Actividades
+    </h1>
+
+    <p class="subtitulo">
+
+        Descubre y participa en las actividades organizadas por la biblioteca.
+
+    </p>
+
+    <div id="listaActividades">
+
+    </div>
+
+</div>
+
+<script src="../js/usuario.js"></script>
+
+<script src="../js/actividades.js"></script>
+
+</body>
+</html>

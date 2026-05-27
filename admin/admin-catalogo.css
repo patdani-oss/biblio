@@ -1,0 +1,220 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#6b4423;
+    color:white;
+    padding:25px;
+    box-sizing:border-box;
+    position:fixed;
+    left:0;
+    top:0;
+}
+
+.sidebar h2{
+    margin-bottom:40px;
+    text-align:center;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#8b5e3c;
+}
+
+.sidebar .activo{
+    background:#8b5e3c;
+}
+
+/* CONTENIDO */
+
+.contenido{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    padding:40px;
+    box-sizing:border-box;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top h1{
+    margin:0;
+    color:#3d2414;
+}
+
+.btnAgregar{
+    background:#8b5e3c;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.btnAgregar:hover{
+    background:#6b4423;
+}
+
+/* FILTROS */
+
+.filtros{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+}
+
+.filtros input,
+.filtros select{
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    background:white;
+}
+
+/* LIBROS */
+
+.libros{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:40px;
+}
+
+.card{
+    width:230px;
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.card h3{
+    margin-top:15px;
+    font-size:18px;
+    color:#333;
+}
+
+.card p{
+    margin:8px 0;
+    color:#666;
+}
+
+.estadoLibro{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+    color:#8b5e3c;
+}
+
+/* BOTONES */
+
+.botones{
+    display:flex;
+    gap:8px;
+    margin-top:15px;
+}
+
+.btnPdf{
+    flex:1;
+    background:#8b5e3c;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    padding:10px;
+    border-radius:10px;
+}
+
+.btnEstado{
+    flex:1;
+    background:#f39c12;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.btnEliminar{
+    flex:1;
+    background:#e74c3c;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.modalContenido{
+    width:400px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.modalContenido h2{
+    margin-top:0;
+}
+
+.modalContenido input{
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+.modalContenido button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#8b5e3c;
+    color:white;
+}
+
+.cerrar{
+    background:#e74c3c !important;
+}

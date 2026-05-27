@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Centro de Ayuda</title>
+
+    <link rel="stylesheet" href="../css/ayuda.css">
+
+</head>
+<body>
+
+<script>
+
+    if(localStorage.getItem("tipoUsuario") != "usuario"){
+
+        alert("Debes iniciar sesión");
+
+        window.location.href = "../index.html";
+    }
+
+</script>
+
+<div class="sidebar">
+
+    <h1>IcaBooks</h1>
+
+    <div class="menu">
+
+        <a href="usuario.html">
+            🏠 Inicio
+        </a>
+
+        <a href="actividades.html">
+            📅 Actividades
+        </a>
+
+        <a href="reportes.html">
+            📄 Reportes
+        </a>
+
+        <a href="ayuda.html" class="activo">
+            ❓ Ayuda
+        </a>
+
+        <a href="reservas.html">
+            🔖 Reservas
+        </a>
+
+        <a href="catalogo.html">
+            📚 Catálogo
+        </a>
+
+        <a href="#"
+           onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </a>
+
+    </div>
+
+    <div class="card-ayuda">
+
+        <h3>
+            ¿Necesitas ayuda?
+        </h3>
+
+        <p>
+            Si no encuentras lo que buscas,
+            puedes enviar un reporte.
+        </p>
+
+        <a href="reportes.html"
+           class="btn-reporte">
+
+            Enviar reporte
+
+        </a>
+
+    </div>
+
+</div>
+
+<div class="contenido">
+
+    <h1 class="titulo">
+        Centro de Ayuda
+    </h1>
+
+    <p class="subtitulo">
+        Estamos aquí para ayudarte a sacar el máximo provecho de tu biblioteca.
+    </p>
+
+    <h2 class="seccion">
+        📚 Guías rápidas
+    </h2>
+
+    <div class="guias">
+
+        <div class="guia"
+             onclick="toggleGuia('guia1')">
+
+            <h3>
+                📖 Reservar un libro
+            </h3>
+
+            <p>
+                Haz clic para ver la guía.
+            </p>
+
+            <div id="guia1"
+                 class="contenido-guia">
+
+                <ol>
+
+                    <li>
+                        Ingresa al catálogo.
+                    </li>
+
+                    <li>
+                        Selecciona el libro que deseas.
+                    </li>
+
+                    <li>
+                        Presiona el botón Reservar.
+                    </li>
+
+                    <li>
+                        Completa tus datos personales.
+                    </li>
+
+                    <li>
+                        Confirma la reserva.
+                    </li>
+
+                    <li>
+                        Espera la respuesta del administrador.
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+        <div class="guia"
+             onclick="toggleGuia('guia2')">
+
+            <h3>
+                📄 Leer PDF
+            </h3>
+
+            <p>
+                Haz clic para ver la guía.
+            </p>
+
+            <div id="guia2"
+                 class="contenido-guia">
+
+                <ol>
+
+                    <li>
+                        Ingresa al catálogo.
+                    </li>
+
+                    <li>
+                        Busca un libro con PDF disponible.
+                    </li>
+
+                    <li>
+                        Presiona "Leer PDF".
+                    </li>
+
+                    <li>
+                        El libro se abrirá automáticamente en una nueva pestaña.
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+        <div class="guia"
+             onclick="toggleGuia('guia3')">
+
+            <h3>
+                🔑 Recuperar contraseña
+            </h3>
+
+            <p>
+                Haz clic para ver la guía.
+            </p>
+
+            <div id="guia3"
+                 class="contenido-guia">
+
+                <ol>
+
+                    <li>
+                        Ingresa a la sección Reportes.
+                    </li>
+
+                    <li>
+                        Envía una solicitud indicando que olvidaste tu contraseña.
+                    </li>
+
+                    <li>
+                        El administrador revisará tu solicitud.
+                    </li>
+
+                    <li>
+                        Recibirás una respuesta con los pasos para recuperar tu acceso.
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <h2 class="seccion">
+        📞 Contacto y soporte
+    </h2>
+
+    <div class="contacto">
+
+        <p>
+            📧 biblioteca@icabooks.edu.pe
+        </p>
+
+        <p>
+            📱 +51 999 999 999
+        </p>
+
+        <p>
+            🕒 Lunes a Viernes
+            8:00 a.m. - 6:00 p.m.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="../js/usuario.js"></script>
+<script src="../js/ayuda.js"></script>
+
+</body>
+</html>
